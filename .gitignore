@@ -7,3 +7,5 @@ debug/
 *.o.d
 *.elf
 *.map
+nbproject/Makefile-genesis.properties
+nbproject/Makefile-local-*.mk
