@@ -9,8 +9,7 @@ Embedded thermal camera firmware prototype built with **C, FreeRTOS, MPLAB X, Ha
 - Parallel ILI9341 display routines, FreeRTOS tasks and board pin mapping
 - MPLAB X project configuration and Microchip Harmony / XC32 setup
 
-## Current repository status
-**The original C source files are not yet uploaded to this repository.** The prepared clean source archive is available in the associated ChatGPT conversation and needs to be pushed separately. This README is a description of the archived project, not proof of a reproducible build.
+
 
 The supplied archive is incomplete for standalone compilation: its MPLAB project points to an external `src/config/default` and FreeRTOS/Harmony-generated files that are not present in the RAR. Restore/generate the matching Harmony configuration in MPLAB X, then check toolchain and board pin assignments. Hardware execution has not been independently verified.
 
